@@ -1,7 +1,7 @@
 "use client";
 
 import { startTransition, useActionState, useEffect, useRef, useState } from "react";
-import { deleteTermAction, saveTermAction } from "@/app/admin/translation-actions";
+import { deleteTermAction, saveTermAction } from "@/app/admin/_actions/translation";
 import type { GlossaryTerm } from "@/lib/translation/text";
 import { confirmDialog } from "../ui/confirm";
 import { toast } from "../ui/toast";

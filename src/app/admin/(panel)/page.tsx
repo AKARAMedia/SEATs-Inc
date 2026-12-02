@@ -1,11 +1,11 @@
 import Link from "next/link";
-import ViewsChart from "@/components/admin/ViewsChart";
+import ViewsChart from "@/components/admin/dashboard/ViewsChart";
 import { Icon, type IconName } from "@/components/admin/ui/icons";
-import { adminDashboard } from "@/lib/admin-data";
+import { adminDashboard } from "@/lib/admin/data";
 import { requireAdmin } from "@/lib/auth";
-import { messageCompany, shortDate } from "@/lib/format";
-import { can } from "@/lib/permissions";
-import { dailyStats, topPages } from "@/lib/stats";
+import { messageCompany, shortDate } from "@/lib/utils/format";
+import { can } from "@/lib/auth/permissions";
+import { dailyStats, topPages } from "@/lib/admin/stats";
 
 export const metadata = { title: "Dashboard" };
 

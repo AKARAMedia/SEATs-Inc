@@ -1,9 +1,9 @@
-import { ProfileForm, PasswordForm } from "@/components/admin/AccountForms";
+import { ProfileForm, PasswordForm } from "@/components/admin/account/AccountForms";
 import { ConfirmForm } from "@/components/admin/ui/confirm";
-import { adminUserSessions, describeDevice, fmtDateTime } from "@/lib/admin-data";
+import { adminUserSessions, describeDevice, fmtDateTime } from "@/lib/admin/data";
 import { requireAdmin } from "@/lib/auth";
-import { ROLE_LABELS } from "@/lib/permissions";
-import { signOutOthersAction } from "@/app/admin/user-actions";
+import { ROLE_LABELS } from "@/lib/auth/permissions";
+import { signOutOthersAction } from "@/app/admin/_actions/users";
 
 export const metadata = { title: "My account" };
 

@@ -4,7 +4,7 @@ import { STATUS_STYLE } from "@/components/admin/translate/status";
 import { requireAdmin } from "@/lib/auth";
 import Pagination from "@/components/admin/ui/Pagination";
 import PageSizeSelect from "@/components/admin/ui/PageSizeSelect";
-import { shortDate } from "@/lib/format";
+import { shortDate } from "@/lib/utils/format";
 import type { ItemStatus } from "@/lib/translation/align";
 import { listTranslationItems } from "@/lib/translation/center";
 import { keyToSlug } from "@/lib/translation/text";

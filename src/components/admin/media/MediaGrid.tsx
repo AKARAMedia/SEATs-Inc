@@ -1,8 +1,8 @@
 "use client";
 
-import type { MediaItem } from "@/lib/media-library";
+import type { MediaItem } from "@/lib/media/library";
 
-export { filterMedia, type MediaFilter } from "@/lib/media-paging";
+export { filterMedia, type MediaFilter } from "@/lib/media/paging";
 
 export function fmtSize(bytes: number) {
   return bytes >= 1024 * 1024 ? `${(bytes / 1024 / 1024).toFixed(1)} MB` : `${Math.max(1, Math.round(bytes / 1024))} KB`;

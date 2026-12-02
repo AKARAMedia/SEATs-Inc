@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState, useTransition } from "react";
-import { publishTranslationAction, saveTranslationDraftAction } from "@/app/admin/translation-actions";
+import { publishTranslationAction, saveTranslationDraftAction } from "@/app/admin/_actions/translation";
 import type { Workspace, WorkspaceRow } from "@/lib/translation/center";
 import { htmlText, termsIn, wordDiff } from "@/lib/translation/text";
 import { confirmDialog } from "../ui/confirm";

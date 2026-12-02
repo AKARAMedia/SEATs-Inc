@@ -1,9 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
-import { adminListPosts, POST_PAGE_SIZES } from "@/lib/admin-data";
+import { adminListPosts, POST_PAGE_SIZES } from "@/lib/admin/data";
 import { requireAdmin } from "@/lib/auth";
-import { can } from "@/lib/permissions";
-import PublishToggle from "@/components/admin/PublishToggle";
+import { can } from "@/lib/auth/permissions";
+import PublishToggle from "@/components/admin/posts/PublishToggle";
 import Pagination from "@/components/admin/ui/Pagination";
 import FilterForm from "@/components/admin/ui/FilterForm";
 import AutoSubmitSelect from "@/components/admin/ui/AutoSubmitSelect";

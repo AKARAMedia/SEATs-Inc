@@ -1,6 +1,6 @@
 import Link from "next/link";
-import PostForm from "@/components/admin/PostForm";
-import { adminCategories, toLocalInput } from "@/lib/admin-data";
+import PostForm from "@/components/admin/posts/PostForm";
+import { adminCategories, toLocalInput } from "@/lib/admin/data";
 import { requireAdmin } from "@/lib/auth";
 
 export const metadata = { title: "New post" };

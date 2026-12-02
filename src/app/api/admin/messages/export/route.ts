@@ -1,9 +1,9 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { getSession } from "@/lib/auth";
-import { can } from "@/lib/permissions";
-import { adminExportMessages, type MessageView } from "@/lib/admin-data";
-import { messageDetail } from "@/lib/format";
-import { cambodiaDay } from "@/lib/stats";
+import { can } from "@/lib/auth/permissions";
+import { adminExportMessages, type MessageView } from "@/lib/admin/data";
+import { messageDetail } from "@/lib/utils/format";
+import { cambodiaDay } from "@/lib/admin/stats";
 
 /** CSV cell; prefixes formula-like values so Excel doesn't execute them. */
 function cell(v: string) {

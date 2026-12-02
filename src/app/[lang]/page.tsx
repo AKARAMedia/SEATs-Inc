@@ -6,11 +6,11 @@ import FacebookFeed from "@/components/sections/FacebookFeed";
 import FancyText from "@/components/sections/FancyText";
 import HeroSlider from "@/components/sections/HeroSlider";
 import HomeSitemap from "@/components/sections/HomeSitemap";
-import SmartLink from "@/components/SmartLink";
+import SmartLink from "@/components/ui/SmartLink";
 import { BRAND_TITLE, FACEBOOK_PAGE_URL, SOCIABLEKIT_FACEBOOK_FEED_EMBED_ID } from "@/content/pages/home";
 import { isLang } from "@/lib/i18n";
 import { getBrands, getHomeBanners, getHomeSlides } from "@/lib/home";
-import { safely } from "@/lib/safe";
+import { safely } from "@/lib/utils/safe";
 import { getPublicSettings } from "@/lib/settings";
 
 export const metadata: Metadata = { title: { absolute: "Home - S.E.A.T.S Inc. (シーツインク)" } };

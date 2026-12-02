@@ -1,7 +1,7 @@
 import Link from "next/link";
-import { adminUsersList, fmtDateTime } from "@/lib/admin-data";
+import { adminUsersList, fmtDateTime } from "@/lib/admin/data";
 import { getSession } from "@/lib/auth";
-import { ROLE_LABELS } from "@/lib/permissions";
+import { ROLE_LABELS } from "@/lib/auth/permissions";
 
 export const metadata = { title: "Users" };
 

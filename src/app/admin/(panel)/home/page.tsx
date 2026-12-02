@@ -4,7 +4,7 @@ import { HeroTextForm, PinnedNewsForm } from "@/components/admin/home/HomeSettin
 import ScheduledImages from "@/components/admin/home/ScheduledImages";
 import { db, ready } from "@/db";
 import { homeBanners, homeSlides, posts } from "@/db/schema";
-import { adminSettings } from "@/lib/admin-data";
+import { adminSettings } from "@/lib/admin/data";
 import { requireAdmin } from "@/lib/auth";
 
 export const metadata = { title: "Home page" };

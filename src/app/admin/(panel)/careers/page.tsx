@@ -6,7 +6,7 @@ import { db, ready } from "@/db";
 import { APPLICATION_STATUSES, jobApplications, jobs, type ApplicationStatus } from "@/db/schema";
 import { requireAdmin } from "@/lib/auth";
 import { STATUS_LABELS } from "@/lib/careers";
-import { shortDate } from "@/lib/format";
+import { shortDate } from "@/lib/utils/format";
 
 export const metadata = { title: "Careers" };
 

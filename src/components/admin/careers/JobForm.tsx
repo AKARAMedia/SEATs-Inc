@@ -1,8 +1,8 @@
 "use client";
 
 import { startTransition, useActionState, useRef } from "react";
-import { saveJobAction } from "@/app/admin/career-actions";
-import RichTextEditor from "../RichTextEditor";
+import { saveJobAction } from "@/app/admin/_actions/careers";
+import RichTextEditor from "../editor/RichTextEditor";
 import { FieldError, FormError } from "../ui/Field";
 import { useUnsavedChanges } from "../ui/useUnsavedChanges";
 

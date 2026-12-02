@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { OUR_BUSINESSES } from "@/content/pages/option-career";
 import type { Lang } from "@/lib/i18n";
-import SmartLink from "@/components/SmartLink";
+import SmartLink from "@/components/ui/SmartLink";
 
 export default function OurBusinesses({ lang }: { lang: Lang }) {
   return (

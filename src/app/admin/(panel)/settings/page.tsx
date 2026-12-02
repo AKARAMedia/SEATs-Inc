@@ -1,12 +1,12 @@
 import Link from "next/link";
-import { CareerHrContactForm, CompanyForm, ContactSettingsForm, MaintenanceForm, SeoForm, SocialForm } from "@/components/admin/SettingsForms";
-import { adminSettings, fmtDateTime } from "@/lib/admin-data";
-import { emailConfigured } from "@/lib/email";
-import type { SettingsGroup } from "@/lib/settings-schema";
-import VersionList from "@/components/admin/VersionList";
+import { CareerHrContactForm, CompanyForm, ContactSettingsForm, MaintenanceForm, SeoForm, SocialForm } from "@/components/admin/settings/SettingsForms";
+import { adminSettings, fmtDateTime } from "@/lib/admin/data";
+import { emailConfigured } from "@/lib/mail/email";
+import type { SettingsGroup } from "@/lib/settings/schema";
+import VersionList from "@/components/admin/posts/VersionList";
 import { Icon } from "@/components/admin/ui/icons";
-import { listVersions } from "@/lib/activity";
-import { restoreSettingsVersionAction } from "@/app/admin/settings-actions";
+import { listVersions } from "@/lib/admin/activity";
+import { restoreSettingsVersionAction } from "@/app/admin/_actions/settings";
 
 export const metadata = { title: "Settings" };
 

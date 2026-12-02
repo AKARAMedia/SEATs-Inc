@@ -1,9 +1,9 @@
 "use client";
 
 import { startTransition, useActionState, useRef, useState } from "react";
-import { saveSettingsAction } from "@/app/admin/settings-actions";
-import type { Settings } from "@/lib/settings-schema";
-import ImageField from "../ImageField";
+import { saveSettingsAction } from "@/app/admin/_actions/settings";
+import type { Settings } from "@/lib/settings/schema";
+import ImageField from "../media/ImageField";
 import { FormError } from "../ui/Field";
 import { useUnsavedChanges } from "../ui/useUnsavedChanges";
 

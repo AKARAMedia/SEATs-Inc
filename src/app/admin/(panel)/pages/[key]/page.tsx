@@ -1,14 +1,14 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import PageEditor from "@/components/admin/pages/PageEditor";
-import VersionList from "@/components/admin/VersionList";
+import VersionList from "@/components/admin/posts/VersionList";
 import { ConfirmForm } from "@/components/admin/ui/confirm";
 import { Icon } from "@/components/admin/ui/icons";
-import { listVersions } from "@/lib/activity";
+import { listVersions } from "@/lib/admin/activity";
 import { requireAdmin } from "@/lib/auth";
 import { isPageKey, PAGES } from "@/lib/pages/registry";
 import { loadPageForEdit } from "@/lib/pages/store";
-import { resetPageAction, restorePageVersionAction } from "@/app/admin/page-actions";
+import { resetPageAction, restorePageVersionAction } from "@/app/admin/_actions/pages";
 
 export const metadata = { title: "Edit page" };
 

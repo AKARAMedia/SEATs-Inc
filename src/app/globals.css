@@ -152,8 +152,8 @@
     border-radius: 4px;
   }
   /* Image looks chosen in the post editor, stored as data-* on the <img>: data-shape, data-size, data-align,
-     data-focus, data-radius, data-frame, data-gap (see IMAGE_LOOK_OPTIONS in src/lib/image-options.ts).
-     An image with a caption becomes a <figure class="seats-figure"> (src/lib/gallery.ts) that carries size,
+     data-focus, data-radius, data-frame, data-gap (see IMAGE_LOOK_OPTIONS in src/lib/media/image-options.ts).
+     An image with a caption becomes a <figure class="seats-figure"> (src/lib/media/gallery.ts) that carries size,
      align and gap, while its <img> keeps the rest. */
   .prose-seats img[data-shape],
   .prose-seats img[data-size],
@@ -347,7 +347,7 @@
     color: #666;
     margin: 1.5em 0;
   }
-  /* Article galleries: justified rows (see src/lib/gallery.ts) — every photo keeps its original aspect ratio */
+  /* Article galleries: justified rows (see src/lib/media/gallery.ts) — every photo keeps its original aspect ratio */
   .prose-seats .wp-block-gallery,
   .prose-seats .gallery {
     display: flex;

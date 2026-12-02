@@ -7,8 +7,8 @@ import { Icon } from "@/components/admin/ui/icons";
 import { db, ready } from "@/db";
 import { jobApplications, jobs } from "@/db/schema";
 import { requireAdmin } from "@/lib/auth";
-import { longDate } from "@/lib/format";
-import { deleteApplicationAction } from "@/app/admin/career-actions";
+import { longDate } from "@/lib/utils/format";
+import { deleteApplicationAction } from "@/app/admin/_actions/careers";
 
 export const metadata = { title: "Application" };
 

@@ -1,7 +1,7 @@
 "use client";
 
 import { startTransition, useActionState } from "react";
-import { loginAction } from "../actions";
+import { loginAction } from "../_actions/core";
 
 export default function LoginForm() {
   const [state, action, pending] = useActionState(loginAction, undefined);

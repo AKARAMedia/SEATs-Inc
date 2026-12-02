@@ -1,10 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ChevronRight } from "@/components/icons";
+import { ChevronRight } from "@/components/ui/icons";
 import { href, t, type Lang } from "@/lib/i18n";
 import type { NewsItem } from "@/lib/news";
 import ArticleLightbox from "@/components/news/ArticleLightbox";
-import { prepareArticleHtml } from "@/lib/gallery";
+import { prepareArticleHtml } from "@/lib/media/gallery";
 import { originalImage } from "@/lib/media";
 
 function dateParts(iso: string, lang: Lang) {

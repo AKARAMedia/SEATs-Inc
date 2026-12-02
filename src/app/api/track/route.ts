@@ -1,4 +1,4 @@
-import { recordPageView } from "@/lib/stats";
+import { recordPageView } from "@/lib/admin/stats";
 
 export async function POST(req: Request) {
   const ua = req.headers.get("user-agent") ?? "";

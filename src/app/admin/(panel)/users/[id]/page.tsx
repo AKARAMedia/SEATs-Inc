@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import UserForm from "@/components/admin/UserForm";
+import UserForm from "@/components/admin/users/UserForm";
 import { ConfirmForm } from "@/components/admin/ui/confirm";
-import { adminGetUser, adminUserSessions, describeDevice, fmtDateTime } from "@/lib/admin-data";
+import { adminGetUser, adminUserSessions, describeDevice, fmtDateTime } from "@/lib/admin/data";
 import { getSession } from "@/lib/auth";
-import { deleteUserAction, signOutUserAction } from "@/app/admin/user-actions";
+import { deleteUserAction, signOutUserAction } from "@/app/admin/_actions/users";
 
 export const metadata = { title: "Edit user" };
 

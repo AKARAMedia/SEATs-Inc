@@ -1,6 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { jwtVerify } from "jose";
-import { SESSION_COOKIE, sessionKey } from "@/lib/session-key";
+import { SESSION_COOKIE, sessionKey } from "@/lib/auth/session-key";
 import { LANG_COOKIE } from "@/lib/i18n";
 import LEGACY_SLUGS from "@/content/legacy-redirects.json";
 

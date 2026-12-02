@@ -4,7 +4,7 @@ import { z } from "zod";
 import { db, ready } from "@/db";
 import { applicationFiles, jobApplications } from "@/db/schema";
 import { getOpenJob } from "@/lib/careers";
-import { sendEmail } from "@/lib/email";
+import { sendEmail } from "@/lib/mail/email";
 import { isLang, type Lang } from "@/lib/i18n";
 import { getSettings } from "@/lib/settings";
 

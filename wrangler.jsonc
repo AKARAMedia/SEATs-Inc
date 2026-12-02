@@ -12,7 +12,7 @@
     "directory": ".open-next/assets",
     "binding": "ASSETS",
     // The build puts the /uploads/ images that exist at build time in this directory, see
-    // scripts/export-static.ts. Files under /_next, /media and /jp are served by Cloudflare
+    // scripts/build/export-static.ts. Files under /_next, /media and /jp are served by Cloudflare
     // *without running the Worker* (free, no CPU). Everything else runs worker/index.mjs first, which
     // renders pages from the database and keeps them in the edge cache for a short time. Each page view
     // therefore counts as one Worker request.
@@ -54,7 +54,7 @@
     "SITE_URL": "https://seats-inc.com",
     // Public by design (Web3Forms access keys are meant to be embedded in client-side form HTML,
     // like a Stripe publishable key) — delivers Contact form submissions to hr-recruiting@seats-inc.com.
-    // Recovered from the original site's exported HTML (content-export/pages/en/contact.html).
+    // Recovered from the original site's exported HTML (data/wp-export/pages/en/contact.html).
     "WEB3FORMS_ACCESS_KEY": "64ae37f2-b95c-4ab6-89b2-83a266a2882b",
   },
   // Secrets (wrangler secret put <NAME>): DATABASE_URL, SESSION_SECRET, ADMIN_EMAIL, ADMIN_PASSWORD,

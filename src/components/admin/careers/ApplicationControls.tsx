@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useTransition } from "react";
-import { saveApplicationNotesAction, setApplicationStatusAction, setJobOpenAction } from "@/app/admin/career-actions";
+import { saveApplicationNotesAction, setApplicationStatusAction, setJobOpenAction } from "@/app/admin/_actions/careers";
 import type { ApplicationStatus } from "@/db/schema";
 import { toast } from "../ui/toast";
 

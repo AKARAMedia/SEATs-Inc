@@ -1,4 +1,4 @@
-import type { FormState } from "@/app/admin/actions";
+import type { FormState } from "@/app/admin/_actions/core";
 
 export function FieldError({ state, field }: { state: FormState; field: string }) {
   const msg = state?.fieldErrors?.[field];

@@ -3,7 +3,7 @@ import { and, eq } from "drizzle-orm";
 import { db, ready } from "@/db";
 import { applicationFiles, jobApplications, jobs } from "@/db/schema";
 import { getSettings } from "@/lib/settings";
-import { sendEmail } from "@/lib/email";
+import { sendEmail } from "@/lib/mail/email";
 
 // Public endpoint for the seatsinc-career.com job application form (a separate Next.js app that
 // only reads this database directly — writes, like applications, go through this API instead).

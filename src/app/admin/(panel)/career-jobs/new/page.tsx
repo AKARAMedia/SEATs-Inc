@@ -1,5 +1,5 @@
 import Link from "next/link";
-import CareerJobForm from "@/components/admin/CareerJobForm";
+import CareerJobForm from "@/components/admin/careers/CareerJobForm";
 import { requireAdmin } from "@/lib/auth";
 
 export const metadata = { title: "New career job" };

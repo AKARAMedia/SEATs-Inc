@@ -1,12 +1,12 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import MessageList from "@/components/admin/MessageList";
+import MessageList from "@/components/admin/messages/MessageList";
 import AutoSubmitSelect from "@/components/admin/ui/AutoSubmitSelect";
 import FilterForm from "@/components/admin/ui/FilterForm";
 import PageSizeSelect from "@/components/admin/ui/PageSizeSelect";
 import Pagination from "@/components/admin/ui/Pagination";
 import { Icon } from "@/components/admin/ui/icons";
-import { adminMessages, MESSAGE_PAGE_SIZES, type MessageView } from "@/lib/admin-data";
+import { adminMessages, MESSAGE_PAGE_SIZES, type MessageView } from "@/lib/admin/data";
 
 export const metadata = { title: "Messages" };
 

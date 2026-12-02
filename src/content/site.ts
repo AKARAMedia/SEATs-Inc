@@ -44,7 +44,7 @@ export const MAIN_NAV: NavItem[] = [
   { label: { en: "Recruit", ja: "S.E.A.T.Sではたらく" }, href: "/option-career/", highlight: true },
 ];
 
-// Social links, map link and company contact details are admin-editable: see src/lib/settings-schema.ts
+// Social links, map link and company contact details are admin-editable: see src/lib/settings/schema.ts
 
 export const FOOTER = {
   about: {

@@ -1,13 +1,13 @@
 import { Suspense } from "react";
 import { requireAdmin } from "@/lib/auth";
-import { unreadMessageCount } from "@/lib/admin-data";
+import { unreadMessageCount } from "@/lib/admin/data";
 import { newApplicationCount } from "@/lib/careers";
-import { can } from "@/lib/permissions";
+import { can } from "@/lib/auth/permissions";
 import { getSettings } from "@/lib/settings";
 import Link from "next/link";
-import { logoutAction } from "../actions";
-import AdminSidebar from "@/components/admin/AdminSidebar";
-import PublishStatus from "@/components/admin/PublishStatus";
+import { logoutAction } from "../_actions/core";
+import AdminSidebar from "@/components/admin/layout/AdminSidebar";
+import PublishStatus from "@/components/admin/posts/PublishStatus";
 import { FlashToast, Toaster } from "@/components/admin/ui/toast";
 import { ConfirmHost } from "@/components/admin/ui/confirm";
 

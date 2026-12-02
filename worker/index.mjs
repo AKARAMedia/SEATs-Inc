@@ -8,7 +8,7 @@
 //    "seats-lang" cookie, see src/middleware.ts), so the language is part of the cache key.
 //
 // 2. Admin-uploaded images (/uploads/...): images that existed at the last build are static files
-//    (scripts/export-static.ts); newer ones only exist in the database and are served by
+//    (scripts/build/export-static.ts); newer ones only exist in the database and are served by
 //    src/app/uploads/[...key], then kept in the edge cache because their URLs never change.
 //
 // wrangler.jsonc "assets.run_worker_first" sends page-like requests and /uploads images here; /_next, /media

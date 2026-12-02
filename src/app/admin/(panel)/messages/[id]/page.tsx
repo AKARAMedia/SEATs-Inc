@@ -1,11 +1,11 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import MarkRead from "@/components/admin/MarkRead";
+import MarkRead from "@/components/admin/messages/MarkRead";
 import { ConfirmForm } from "@/components/admin/ui/confirm";
 import { Icon } from "@/components/admin/ui/icons";
-import { adminGetMessage } from "@/lib/admin-data";
-import { longDate, messageDetail } from "@/lib/format";
-import { deleteMessagesAction, setArchivedAction, setReadAction } from "@/app/admin/message-actions";
+import { adminGetMessage } from "@/lib/admin/data";
+import { longDate, messageDetail } from "@/lib/utils/format";
+import { deleteMessagesAction, setArchivedAction, setReadAction } from "@/app/admin/_actions/messages";
 
 export const metadata = { title: "Message" };
 

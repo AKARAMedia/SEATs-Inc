@@ -1,12 +1,12 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import DiffView from "@/components/admin/DiffView";
+import DiffView from "@/components/admin/posts/DiffView";
 import { ConfirmForm } from "@/components/admin/ui/confirm";
-import { restorePostVersionAction } from "@/app/admin/actions";
-import { adminCategories, adminGetPost, fmtDateTime } from "@/lib/admin-data";
-import { getVersion } from "@/lib/activity";
+import { restorePostVersionAction } from "@/app/admin/_actions/core";
+import { adminCategories, adminGetPost, fmtDateTime } from "@/lib/admin/data";
+import { getVersion } from "@/lib/admin/activity";
 import { requireAdmin } from "@/lib/auth";
-import { can } from "@/lib/permissions";
+import { can } from "@/lib/auth/permissions";
 import { htmlParagraphs, htmlText } from "@/lib/translation/text";
 import type { Post } from "@/db/schema";
 

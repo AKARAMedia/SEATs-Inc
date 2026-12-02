@@ -1,8 +1,8 @@
 import { redirect } from "next/navigation";
 import MediaLibrary from "@/components/admin/media/MediaLibrary";
 import { requireAdmin } from "@/lib/auth";
-import { queryMedia, type MediaListFilter } from "@/lib/media-library";
-import { MEDIA_PAGE_SIZES } from "@/lib/media-paging";
+import { queryMedia, type MediaListFilter } from "@/lib/media/library";
+import { MEDIA_PAGE_SIZES } from "@/lib/media/paging";
 
 export const metadata = { title: "Media library" };
 

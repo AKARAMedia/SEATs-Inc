@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import CompanyTitle from "@/components/sections/CompanyTitle";
 import InfoIcon, { type InfoIconName } from "@/components/sections/InfoIcon";
 import PhotoGallery from "@/components/sections/PhotoGallery";
-import SmartLink from "@/components/SmartLink";
+import SmartLink from "@/components/ui/SmartLink";
 import { getPage } from "@/lib/pages/store";
 import { isLang } from "@/lib/i18n";
 

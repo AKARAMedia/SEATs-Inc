@@ -3,7 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import type { Lang } from "@/lib/i18n";
-import { SearchIcon } from "@/components/icons";
+import { SearchIcon } from "@/components/ui/icons";
 
 export default function HomeNewsSearch({ lang }: { lang: Lang }) {
   const [q, setQ] = useState("");

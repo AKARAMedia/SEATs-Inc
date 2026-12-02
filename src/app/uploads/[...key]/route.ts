@@ -1,4 +1,4 @@
-import { loadUpload, uploadKey } from "@/lib/storage";
+import { loadUpload, uploadKey } from "@/lib/media/storage";
 
 // Serves admin-uploaded images stored in the database (Cloudflare Workers). In local dev the files
 // live in public/uploads/ and are served as static files before this route is reached.
