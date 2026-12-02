@@ -1,5 +1,5 @@
 import Link from "next/link";
-import UserForm from "@/components/admin/UserForm";
+import UserForm from "@/components/admin/users/UserForm";
 import { requireAdmin } from "@/lib/auth";
 
 export const metadata = { title: "Add user" };

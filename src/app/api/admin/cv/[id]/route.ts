@@ -3,7 +3,7 @@ import { eq } from "drizzle-orm";
 import { db, ready } from "@/db";
 import { applicationFiles, jobApplications } from "@/db/schema";
 import { getSession } from "@/lib/auth";
-import { can } from "@/lib/permissions";
+import { can } from "@/lib/auth/permissions";
 
 /** Download an applicant's CV. Only signed-in users with Careers access. */
 export async function GET(req: Request, { params }: RouteContext<"/api/admin/cv/[id]">) {

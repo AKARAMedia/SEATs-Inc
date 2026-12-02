@@ -1,9 +1,9 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { pickerMediaAction } from "@/app/admin/media-actions";
-import type { MediaItem } from "@/lib/media-library";
-import { uploadImageWithSize } from "../upload";
+import { pickerMediaAction } from "@/app/admin/_actions/media";
+import type { MediaItem } from "@/lib/media/library";
+import { uploadImageWithSize } from "./upload";
 import MediaGrid, { filterMedia, fmtSize, type MediaFilter } from "./MediaGrid";
 
 export type Picked = { url: string; width: number; height: number; alt: string };

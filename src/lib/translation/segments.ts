@@ -1,6 +1,6 @@
 import "server-only";
 import crypto from "node:crypto";
-import { loadFragment, type Cheerio, type CheerioAPI } from "@/lib/html";
+import { loadFragment, type Cheerio, type CheerioAPI } from "@/lib/utils/html";
 import type { AnyNode } from "domhandler";
 import { htmlText, normalizeForMatch } from "./text";
 

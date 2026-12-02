@@ -1,7 +1,7 @@
 "use client";
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
-import { savePageAction } from "@/app/admin/page-actions";
+import { savePageAction } from "@/app/admin/_actions/pages";
 import { getAt, humanize, isImageUrl, isPair, isParas, matchPath, newItem, setAt, type Path } from "@/lib/pages/shape";
 import MediaPicker, { type Picked } from "../media/MediaPicker";
 import { toast } from "../ui/toast";

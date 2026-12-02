@@ -1,4 +1,4 @@
-import SmartLink from "@/components/SmartLink";
+import SmartLink from "@/components/ui/SmartLink";
 import { SITEMAP } from "@/content/pages/home";
 import type { Lang } from "@/lib/i18n";
 

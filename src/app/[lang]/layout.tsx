@@ -1,10 +1,10 @@
 import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
 import { Open_Sans, Roboto, Roboto_Slab } from "next/font/google";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
-import CookieBanner from "@/components/CookieBanner";
-import PageTracker from "@/components/PageTracker";
+import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
+import CookieBanner from "@/components/layout/CookieBanner";
+import PageTracker from "@/components/layout/PageTracker";
 import { isLang } from "@/lib/i18n";
 import { getPublicSettings } from "@/lib/settings";
 import { SITE_ICONS } from "@/lib/site-icons";

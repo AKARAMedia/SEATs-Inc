@@ -1,15 +1,15 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import PostForm from "@/components/admin/PostForm";
+import PostForm from "@/components/admin/posts/PostForm";
 import { ConfirmForm } from "@/components/admin/ui/confirm";
-import { adminCategories, adminGetPost, toLocalInput } from "@/lib/admin-data";
+import { adminCategories, adminGetPost, toLocalInput } from "@/lib/admin/data";
 import { requireAdmin } from "@/lib/auth";
-import { can } from "@/lib/permissions";
-import { clonePostAction, deletePostAction, restorePostVersionAction } from "@/app/admin/actions";
-import VersionList from "@/components/admin/VersionList";
+import { can } from "@/lib/auth/permissions";
+import { clonePostAction, deletePostAction, restorePostVersionAction } from "@/app/admin/_actions/core";
+import VersionList from "@/components/admin/posts/VersionList";
 import { Icon } from "@/components/admin/ui/icons";
-import { listVersions } from "@/lib/activity";
-import { previewToken } from "@/lib/preview";
+import { listVersions } from "@/lib/admin/activity";
+import { previewToken } from "@/lib/auth/preview";
 
 export const metadata = { title: "Edit post" };
 

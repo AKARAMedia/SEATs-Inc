@@ -1,10 +1,10 @@
 import "server-only";
-import { publishChange } from "@/lib/rebuild";
+import { publishChange } from "@/lib/admin/rebuild";
 import { eq } from "drizzle-orm";
 import { db } from "@/db";
 import { pages, translationItems } from "@/db/schema";
 import type { Session } from "@/lib/auth";
-import { ensureBaseline, saveVersion } from "@/lib/activity";
+import { ensureBaseline, saveVersion } from "@/lib/admin/activity";
 import type { PageKey } from "./registry";
 import { bilingualFields } from "./shape";
 import { loadPageForEdit, PAGES_TAG } from "./store";

@@ -1,8 +1,8 @@
 "use client";
 
 import { startTransition, useActionState, useEffect, useState, useTransition } from "react";
-import { deleteHomeItemAction, reorderHomeItemsAction, saveHomeItemAction, setHomeItemVisibleAction } from "@/app/admin/home-actions";
-import ImageField from "../ImageField";
+import { deleteHomeItemAction, reorderHomeItemsAction, saveHomeItemAction, setHomeItemVisibleAction } from "@/app/admin/_actions/home";
+import ImageField from "../media/ImageField";
 import { FormError } from "../ui/Field";
 import SortableList, { MoveButtons } from "../ui/SortableList";
 import { confirmDialog } from "../ui/confirm";

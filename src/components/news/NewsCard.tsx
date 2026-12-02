@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { formatDate, href, type Lang } from "@/lib/i18n";
 import type { NewsItem } from "@/lib/news";
-import { CalendarIcon } from "@/components/icons";
+import { CalendarIcon } from "@/components/ui/icons";
 
 /** Trim like the live Essential Addons post list: 19 words (EN) / ~60 chars (JA), then "...". */
 export function trimExcerpt(text: string, lang: Lang) {

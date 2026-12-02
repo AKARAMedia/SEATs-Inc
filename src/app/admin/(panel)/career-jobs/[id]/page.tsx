@@ -1,11 +1,11 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import CareerJobForm from "@/components/admin/CareerJobForm";
+import CareerJobForm from "@/components/admin/careers/CareerJobForm";
 import { ConfirmForm } from "@/components/admin/ui/confirm";
-import { toLocalInput } from "@/lib/admin-data";
+import { toLocalInput } from "@/lib/admin/data";
 import { requireAdmin } from "@/lib/auth";
-import { getCareerSiteJob } from "@/lib/career-site";
-import { deleteCareerJobAction } from "@/app/admin/career-job-actions";
+import { getCareerSiteJob } from "@/lib/careers/site";
+import { deleteCareerJobAction } from "@/app/admin/_actions/career-jobs";
 
 export const metadata = { title: "Edit career job" };
 

@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { db, ready } from "@/db";
 import { contactMessages } from "@/db/schema";
-import { notifyContact } from "@/lib/contact-notify";
+import { notifyContact } from "@/lib/mail/contact-notify";
 
 // Public endpoint for the standalone JP recruiting landing page (public/jp/), a plain static HTML
 // form with no React/server-action support — posts here as a drop-in replacement for the Formspree

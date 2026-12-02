@@ -2,7 +2,7 @@ import { getCloudflareContext } from "@opennextjs/cloudflare";
 import { asc, desc, eq } from "drizzle-orm";
 import { db, ready } from "@/db";
 import { JOB_SITES, jobs, type JobSite } from "@/db/schema";
-import { errorSummary } from "@/lib/safe";
+import { errorSummary } from "@/lib/utils/safe";
 
 // Public, read-only job feed for other websites (e.g. seatsinc-career.com).
 //   GET /api/jobs/                -> career-site jobs (open and closed — see `open` on each job)

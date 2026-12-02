@@ -6,9 +6,9 @@ import { ConfirmForm } from "@/components/admin/ui/confirm";
 import { Icon } from "@/components/admin/ui/icons";
 import { db, ready } from "@/db";
 import { JOB_TYPES, jobs } from "@/db/schema";
-import { toLocalInput } from "@/lib/admin-data";
+import { toLocalInput } from "@/lib/admin/data";
 import { requireAdmin } from "@/lib/auth";
-import { deleteJobAction } from "@/app/admin/career-actions";
+import { deleteJobAction } from "@/app/admin/_actions/careers";
 
 export const metadata = { title: "Edit job" };
 

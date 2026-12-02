@@ -6,7 +6,7 @@ import NewsCard from "@/components/news/NewsCard";
 import NewsSearchFilter from "@/components/news/NewsSearchFilter";
 import { pageItems } from "@/components/admin/ui/Pagination";
 import { href, type Lang } from "@/lib/i18n";
-import { PAGE_SIZE } from "@/lib/news-shared";
+import { PAGE_SIZE } from "@/lib/news/shared";
 import type { NewsItem } from "@/lib/news";
 
 type Slim = Omit<NewsItem, "body">;

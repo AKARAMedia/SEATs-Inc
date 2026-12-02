@@ -2,8 +2,8 @@ import { NextResponse } from "next/server";
 import { db, ready } from "@/db";
 import { media } from "@/db/schema";
 import { getSession } from "@/lib/auth";
-import { can } from "@/lib/permissions";
-import { saveImage } from "@/lib/storage";
+import { can } from "@/lib/auth/permissions";
+import { saveImage } from "@/lib/media/storage";
 
 /** Image size from the file itself (sharp), falling back to what the browser measured. */
 async function dimensions(file: File, form: FormData) {

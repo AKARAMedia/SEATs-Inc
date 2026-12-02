@@ -3,14 +3,14 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, useTransition } from "react";
-import { deleteMediaAction, saveAltAction } from "@/app/admin/media-actions";
-import type { MediaItem, MediaListFilter, MediaUse } from "@/lib/media-library";
-import { MEDIA_PAGE_SIZES } from "@/lib/media-paging";
+import { deleteMediaAction, saveAltAction } from "@/app/admin/_actions/media";
+import type { MediaItem, MediaListFilter, MediaUse } from "@/lib/media/library";
+import { MEDIA_PAGE_SIZES } from "@/lib/media/paging";
 import { confirmDialog } from "../ui/confirm";
 import PageSizeSelect from "../ui/PageSizeSelect";
 import Pagination from "../ui/Pagination";
 import { toast } from "../ui/toast";
-import { uploadImageWithSize } from "../upload";
+import { uploadImageWithSize } from "./upload";
 import MediaGrid, { fmtSize } from "./MediaGrid";
 
 type Filter = MediaListFilter;

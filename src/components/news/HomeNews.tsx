@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { href, type Lang } from "@/lib/i18n";
 import { homeNews } from "@/lib/home";
-import { safely } from "@/lib/safe";
+import { safely } from "@/lib/utils/safe";
 import NewsCard from "./NewsCard";
 import HomeNewsSearch from "./HomeNewsSearch";
 

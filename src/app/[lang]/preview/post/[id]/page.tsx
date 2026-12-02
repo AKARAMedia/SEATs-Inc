@@ -8,7 +8,7 @@ import { categories, posts } from "@/db/schema";
 import NewsArticle from "@/components/news/NewsArticle";
 import { isLang } from "@/lib/i18n";
 import { localize } from "@/lib/news";
-import { checkPreviewToken } from "@/lib/preview";
+import { checkPreviewToken } from "@/lib/auth/preview";
 import { draftPostJa } from "@/lib/translation/center";
 
 // Private preview of a news post (drafts, scheduled posts, unpublished Japanese drafts).

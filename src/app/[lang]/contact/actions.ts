@@ -4,7 +4,7 @@ import { redirect } from "next/navigation";
 import { z } from "zod";
 import { db, ready } from "@/db";
 import { contactMessages } from "@/db/schema";
-import { notifyContact } from "@/lib/contact-notify";
+import { notifyContact } from "@/lib/mail/contact-notify";
 import { href, isLang, type Lang } from "@/lib/i18n";
 import { CONTACT } from "@/content/pages/contact";
 

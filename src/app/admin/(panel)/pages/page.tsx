@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { requireAdmin } from "@/lib/auth";
-import { fmtDateTime } from "@/lib/admin-data";
+import { fmtDateTime } from "@/lib/admin/data";
 import { PAGE_KEYS, PAGES } from "@/lib/pages/registry";
 import { pageSaveTimes } from "@/lib/pages/store";
 

@@ -4,7 +4,7 @@ import Pagination from "@/components/admin/ui/Pagination";
 import { db, ready } from "@/db";
 import { activityLog } from "@/db/schema";
 import { requireAdmin } from "@/lib/auth";
-import { fmtDateTime } from "@/lib/admin-data";
+import { fmtDateTime } from "@/lib/admin/data";
 import { keyToSlug } from "@/lib/translation/text";
 
 export const metadata = { title: "Activity log" };

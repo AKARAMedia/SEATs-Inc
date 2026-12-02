@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
-import { ChevronRight, CloseIcon } from "@/components/icons";
+import { ChevronRight, CloseIcon } from "@/components/ui/icons";
 
 type Photo = { src: string; alt: string };
 

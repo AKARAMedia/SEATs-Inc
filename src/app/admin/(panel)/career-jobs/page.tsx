@@ -9,13 +9,13 @@ import { Icon } from "@/components/admin/ui/icons";
 import { db, ready } from "@/db";
 import { APPLICATION_STATUSES, jobApplications, jobs, type ApplicationStatus } from "@/db/schema";
 import { requireAdmin } from "@/lib/auth";
-import { CAREER_DEPARTMENTS } from "@/lib/career-departments";
+import { CAREER_DEPARTMENTS } from "@/lib/careers/departments";
 import { STATUS_LABELS } from "@/lib/careers";
-import { CAREER_JOB_PAGE_SIZES, listCareerSiteJobs } from "@/lib/career-site";
-import { shortDate } from "@/lib/format";
-import { importCareerJobsSeedAction } from "@/app/admin/career-job-actions";
-import CareerJobOpenToggle from "@/components/admin/CareerJobOpenToggle";
-import CareerJobQuickEdit from "@/components/admin/CareerJobQuickEdit";
+import { CAREER_JOB_PAGE_SIZES, listCareerSiteJobs } from "@/lib/careers/site";
+import { shortDate } from "@/lib/utils/format";
+import { importCareerJobsSeedAction } from "@/app/admin/_actions/career-jobs";
+import CareerJobOpenToggle from "@/components/admin/careers/CareerJobOpenToggle";
+import CareerJobQuickEdit from "@/components/admin/careers/CareerJobQuickEdit";
 
 export const metadata = { title: "Career Jobs" };
 
