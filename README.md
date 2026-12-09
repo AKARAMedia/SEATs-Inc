@@ -113,7 +113,10 @@ The workflow builds the `main` branch, so merge changes there for them to be inc
 1. Import the GitHub repo `websitecreationakara-debug/SEATs-Inc` into Vercel (framework: Next.js, root directory: repo root).
 2. Storage → connect **Neon Postgres** (sets `DATABASE_URL`) and **Vercel Blob** (sets `BLOB_READ_WRITE_TOKEN`).
 3. Environment variables: `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `SESSION_SECRET` (32+ random bytes), `SITE_URL=https://seats-inc.com`,
-   optionally `CONTACT_WEBHOOK_URL`.
+   optionally `CONTACT_WEBHOOK_URL`. For contact-form delivery, set `WEB3FORMS_ACCESS_KEY` (and optionally
+   `HR_WEB3FORMS_ACCESS_KEY` for a second destination) and/or `RESEND_API_KEY` + `EMAIL_FROM` (requires a domain
+   verified in Resend) — see `.env.example` for details. At least one of these should be set, or messages are only
+   ever visible in the admin Inbox.
 4. Deploy. The build runs migrations against Neon.
 5. Import content once against production: `DATABASE_URL=<neon url> npm run db:import-wp`.
 6. QA the preview URL: `npm run qa:screens -- https://<preview>.vercel.app qa/preview` and compare with `qa/live`.
