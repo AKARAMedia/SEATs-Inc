@@ -77,10 +77,10 @@ export const VALUES: [ValueItem[], ValueItem[]] = [
       },
     },
     {
-      title: { en: "9 FOQ – Fact, Opinion, Question", ja: "9. FOQ - 事実(Fact)  意見(Opinion)  質問(Question)" },
+      title: { en: "9 FOQ – Fact, Opinion, Question", ja: "9. FOQ - 事実(Fact) 意見(Opinion) 質問(Question)" },
       body: {
         en: ["Much of the confusion in daily communication comes from mixing together three very different things — a Fact, an Opinion, and a Question — without making clear which one you are stating.","Before you speak or write, decide which of the three you are communicating, and say so plainly: “This is a fact,” “This is my opinion,” or “This is a question I need answered.” This lets the listener respond in the right way immediately, instead of guessing what kind of response you are looking for.","By separating Fact, Opinion, and Question, we keep discussions efficient, reduce misunderstanding, and make sure that opinions are not mistaken for facts, or questions are not mistaken for conclusions."],
-        ja: ["社内で何か問題を共有する時、必ずFOQを意識します。まず事実・意見・質問を区別して話すことすることで誤解が減り、意見が食い違うことを防げます。事実を述べ、上司に対応を求めるだけでは、そこには何の成長もありません。事実の後に、それに対する自分の意見を述べる、その上で上司に質問や相談をすることで物事を効率的に解決することはできます。仕事は上司にやってもらうのではなく、一緒にやるもの、必ず自分の意見を持つように意識します。"],
+        ja: ["社内で何か問題を共有する時、必ずFOQを意識します。まず事実・意見・質問を区別して話をすることで誤解が減り、意見が食い違うことを防げます。","事実を述べ、上司に対応を求めるだけでは、そこには何の成長もありません。事実の後に、それに対する自分の意見を述べる、その上で上司に質問や相談をすることで物事を効率的に解決することができます。","仕事は上司にやってもらうのではなく、一緒にやるもの、必ず自分の意見を持つように意識します。"],
       },
     },
     {
@@ -96,7 +96,7 @@ export const VALUES: [ValueItem[], ValueItem[]] = [
       title: { en: "11 Telling, Writing, Repeating and Checking", ja: "11. 話す、書く、繰り返し確認する" },
       body: {
         en: ["“Misunderstanding is unavoidable in most communication”, is our basic understanding. It is impossible that people can totally express themselves or understand one’s opinion or feeling by just using the words in any language.","Communication is a tool that people use to do such things, so misunderstanding certainly occurs.","Especially for people who have different cultural backgrounds and try to communicate in their non-native languages.","Based on this premise, the expectation that people will just understand right away when we are just saying once is so foolish.","However, by just repeating the process of “Telling”, “Writing”, “Repeating”, and “Checking”, the abstract things that we want to express ourselves or other people to understand, will become clearer and more concrete."],
-        ja: ["「誤解のない会話はありえない」。これが私たちの基本理解です。","言語という曖昧な記号を用いて私見や感情を伝達する過程で、一言一句の意味理解が100%同じであることはあり得ません。会話はそうした理解の異なる言語の積み重ねで構築されていることから、誤解は必ず生まれます。文化的背景の異なる人同士が、母国語でない言葉で会話するならば尚更です。","その前提に立つならば、一度言っただだけで相手に伝わる（＝行動される）と期待することは愚かです。","「言って、書いて、繰り返して、確認する」。この作業の繰り返しの過程で、伝えたい内容の輪郭が徐々にクリアになっていくイメージです。"],
+        ja: ["「誤解のない会話はありえない。」これが私たちの基本理解です。","言語という曖昧な記号を用いて私見や感情を伝達する過程で、一言一句の意味理解が100%同じであることはあり得ません。会話はそうした理解の異なる言語の積み重ねで構築されていることから、誤解は必ず生まれます。文化的背景の異なる人同士が、母国語でない言葉で会話するならば尚更です。","その前提に立つならば、一度言っただだけで相手に伝わる（＝行動される）と期待することは愚かです。","「言って、書いて、繰り返して、確認する」。この作業の繰り返しの過程で、伝えたい内容の輪郭が徐々にクリアになっていくイメージです。"],
       },
     },
     {
