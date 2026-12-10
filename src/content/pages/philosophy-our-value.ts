@@ -66,7 +66,7 @@ export const VALUES: [ValueItem[], ValueItem[]] = [
       title: { en: "7 Act Before Objection", ja: "7. 異議を唱える前に行動する" },
       body: {
         en: ["When you see a problem, a risk, or an opportunity, raise it and act on it before someone else has to point it out to you. Waiting to be told, or waiting until an objection is raised against you, means you have already lost the initiative.","This does not mean acting recklessly — it means thinking ahead, anticipating what a reviewer, client, or teammate would object to, and addressing it in advance.","People who consistently act before objection are the ones who are trusted with bigger responsibility, because they can be relied on to move a situation forward without needing to be pushed."],
-        ja: ["問題やリスク、あるいは機会に気づいたら、誰かに指摘される前に、自ら声を上げて行動してください。指示を待つこと、あるいは反対意見を受けてから動くことは、すでに主導権を失っていることを意味します。","これは無謀に行動することを意味するのではありません。レビュアーや顧客、チームメンバーがどこに異議を唱えるかを先回りして考え、事前に対応しておくということです。","反対される前に行動し続けられる人こそが、より大きな責任を任される人材です。誰かに動かされるのを待たずに物事を前に進められると信頼されるからです。"],
+        ja: ["指示や依頼に納得できない点があっても、すぐに反対するのではなく、まず一度、求められたことを実行します。これは自分の考えを捨てたり、疑問を飲み込んだりするという意味ではありません。まず行動することで、なぜその指示が出されたのか、その背景や意図を知り、自分がまだ知らないことに気づく場合もあります。最初は自分の方法のほうがよいと思っていても、実際に試すことで、経験のある人やマネージャーがその方法を選んだ理由を理解できることもあり、成長を早めるうえで大切です。","一度試したうえで、なお別の方法がよいと考えるなら、その時点で意見を伝え、話し合えばよいのです。実行した結果や気づきを共有することで、単に異議を唱えるのではなく、よりよい方法を一緒に検討できます。依頼する側も、実際に取り組んだ人の結果や提案を聞く余地が生まれ、建設的な議論につながります。","反対に、何も試さずに最初から否定すると、議論が対立に変わることがあります。","大切なのは、まず行動し、その経験をもとに話し合うことです。"],
       },
     },
     {
