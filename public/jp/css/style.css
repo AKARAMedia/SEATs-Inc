@@ -35,6 +35,9 @@
   --green-bg: #f1faf4;
   --green-border: #cbe7d6;
 
+  /* S.E.A.T.S site secondary (brand lime), used by the In Numbers banner */
+  --lime: #aacd06;
+
   --candidate-blue-bg: #eaf3fb;
   --candidate-blue-border: #2a9bcf;
 
@@ -1640,6 +1643,90 @@ textarea {
 
 .fb-feed-link a:hover {
   text-decoration: underline;
+}
+
+
+/* =====================================================
+   In Numbers banner
+   (link to seats-inc.com/in-numbers/ — the page
+   itself is built with the Next.js site)
+   ===================================================== */
+
+.in-numbers-banner {
+  display: flex;
+
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+
+  max-width: 860px;
+
+  margin: 0 auto 56px;
+
+  padding: 26px 32px;
+
+  background: var(--lime);
+
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow);
+
+  text-align: center;
+
+  text-decoration: none;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+.in-numbers-banner:hover {
+  transform: translateY(-2px);
+
+  background: #9dbe05;
+
+  box-shadow: var(--shadow-strong);
+}
+
+.in-numbers-banner-label {
+  display: block;
+
+  color: var(--white);
+
+  font-size: 12px;
+  font-weight: 700;
+
+  letter-spacing: 0.16em;
+
+  line-height: 1.4;
+}
+
+.in-numbers-banner-title {
+  display: block;
+
+  color: var(--navy);
+
+  font-size: 26px;
+  font-weight: 700;
+
+  line-height: 1.4;
+}
+
+.in-numbers-banner-title-blue {
+  color: var(--blue);
+}
+
+@media (max-width: 700px) {
+
+  .in-numbers-banner {
+    padding: 20px 18px;
+  }
+
+  .in-numbers-banner-title {
+    font-size: 20px;
+  }
+
 }
 
 .learn-grid {

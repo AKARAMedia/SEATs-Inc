@@ -59,6 +59,11 @@ export async function middleware(req: NextRequest) {
   if (pathname === "/ja/jp" || pathname === "/ja/jp/") {
     return NextResponse.redirect(new URL("/jp/", req.url), 301); // same as live
   }
+  // Its own CSS/JS/images live in public/jp/ too. In production Cloudflare serves those files itself,
+  // without running the Worker (wrangler.jsonc "run_worker_first"), but `next dev` sends every request
+  // through here — without this the language rewrite below turns /jp/css/style.css into /en/jp/css/...,
+  // which does not exist, so the whole recruiting page loads unstyled.
+  if (pathname.startsWith("/jp/") && /\.[a-z0-9]+$/i.test(pathname)) return NextResponse.next();
   if (pathname === "/jp" || pathname === "/jp/") {
     const url = req.nextUrl.clone();
     url.pathname = "/jp/index.html";
@@ -69,6 +74,11 @@ export async function middleware(req: NextRequest) {
     url.pathname = "/jp/thanks/index.html";
     return NextResponse.rewrite(url);
   }
+
+  // "S.E.A.T.S Inc. IN NUMBERS" (linked from the recruiting LP) keeps the recruiting site's header and
+  // footer, so it has its own root layout (src/app/in-numbers) instead of living under [lang]. Let it
+  // through untouched: the page reads the language cookie itself.
+  if (pathname === "/in-numbers" || pathname === "/in-numbers/") return NextResponse.next();
 
   // Old Japanese URLs (/ja/overview/): same page at the clean URL, language remembered in the cookie
   if (pathname === "/ja" || pathname.startsWith("/ja/")) {

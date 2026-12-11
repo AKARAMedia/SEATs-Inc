@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 const STATIC_PATHS = [
   "/", "/overview/", "/history/", "/philosophy-our-value/", "/ceo-message/",
   "/loka-japanese-foods-beverage/", "/nova-marketing/", "/pisa-food-retail/",
-  "/news-event/", "/contact/", "/option-career/",
+  "/news-event/", "/contact/", "/option-career/", "/in-numbers/",
 ];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {

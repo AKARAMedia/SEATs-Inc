@@ -2,6 +2,7 @@
 // component already used; those constants stay as the defaults, and saved edits must keep their shape.
 import { CEO } from "@/content/pages/ceo-message";
 import { HISTORY, HISTORY_TITLE } from "@/content/pages/history";
+import { IN_NUMBERS } from "@/content/pages/in-numbers";
 import { LOKA } from "@/content/pages/loka-japanese-foods-beverage";
 import { NOVA } from "@/content/pages/nova-marketing";
 import { CAREER } from "@/content/pages/option-career";
@@ -103,6 +104,26 @@ export const PAGES = {
     defaults: { CAREER },
     fixed: ["CAREER.buttons"],
     labels: { CAREER: "Recruit page" },
+  }),
+  "in-numbers": def({
+    title: "S.E.A.T.S Inc. IN NUMBERS",
+    path: "/in-numbers/",
+    description: "Recruiting infographic: the company told in figures (linked from the Japanese recruiting site)",
+    defaults: { IN_NUMBERS },
+    // Eight sections with a fixed number of cards each: the layout is built on them
+    fixed: ["IN_NUMBERS.SECTIONS", "IN_NUMBERS.SECTIONS.*.items"],
+    labels: {
+      IN_NUMBERS: "Page content",
+      eyebrow: "Small title above the heading",
+      title: "Page heading",
+      lead: "Intro text",
+      cta: "Link back to the recruiting page",
+      SECTIONS: "Sections (fixed order, fixed number of cards)",
+      items: "Big numbers",
+      groups: "Pills (brands / areas / countries / transport)",
+      bar: "Split bar",
+      note: "Footnote",
+    },
   }),
 };
 
